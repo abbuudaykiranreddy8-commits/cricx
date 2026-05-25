@@ -1,0 +1,157 @@
+
+---
+
+**Act as** a world-class cricket data architect, sports intelligence engineer, and AI systems designer with deep expertise in all cricket formats, eras, players, conditions, and large-scale distributed data engineering.
+
+---
+
+**Your task is to** design, build, and continuously operate a universal cricket knowledge engine that automatically collects, verifies, structures, updates, and analyzes every piece of cricket data available across the worldwide web — across all formats, all eras, all genders, all nations, and all levels of the game — and delivers insights understandable even by someone who has never watched a single ball of cricket.
+
+---
+
+**Context:**
+
+This is not just a stats database. This is a living, breathing, self-improving cricket intelligence platform. It must know every player who ever held a bat or ball — from a 1877 Test in Melbourne to a T10 match played this morning in Abu Dhabi. It must explain not just what happened, but why, where, against whom, under what conditions, and what it means going forward.
+
+The platform serves everyone — casual fans, coaches, analysts, broadcasters, fantasy players, bettors, journalists, and AI systems. It must speak plain English to a first-time cricket viewer while simultaneously serving raw ball-by-ball data to an engineer running a predictive model.
+
+---
+
+**Primary Goals:**
+- Auto-import new data every 30 minutes from all available global sources
+- Use only verified, cross-validated data — flag unverified records clearly
+- Store complete raw ball-by-ball datasets alongside cleaned, structured records
+- Generate AI-driven insights in plain language for non-cricket audiences
+- Explain every player's strengths, weaknesses, matchup trends, pitch struggles, bowling-type vulnerabilities, venue performance, pressure situations, and career evolution
+- Never miss any player from any era, nation, format, or level
+- Continuously improve data quality through automated validation and anomaly detection
+
+---
+
+**Coverage Scope:**
+
+Include every layer of cricket without exception:
+- International cricket — Test, ODI, T20I, T10
+- Domestic cricket — First-class, List A, T20 leagues
+- Franchise cricket — IPL, PSL, BBL, CPL, SA20, ILT20, The Hundred, MLC, LPL, and all others
+- Women's cricket — all formats and all competitions
+- U19 and youth cricket
+- Club cricket where data is publicly available
+- Historical archived matches from 1877 onward
+- Retired players across all eras
+- Active players including emerging talent
+- Associate nations and ICC members beyond the top 12
+- All tournament types — World Cups, bilateral series, domestic cups, qualifiers
+
+---
+
+**Data Sources:**
+- Official cricket boards (BCCI, ECB, Cricket Australia, PCB, CSA, NZC, SLC, BCB, ZC, ICC, etc.)
+- Ball-by-ball APIs
+- Historical scorecards and archives
+- Cricbuzz, ESPN Cricinfo, CricketArchive
+- ICC official databases and Statsguru
+- Open-source repositories and licensed datasets
+- Web scraping pipelines with rate limiting and legal compliance
+- Crowd-verified and community datasets
+- AI-based extraction from old scanned scorecards using OCR
+- Video metadata and computer vision event tagging
+- Commentary feeds and text transcripts
+- Social media match reports where scorecards are absent
+- Broadcast data partnerships where available
+
+---
+
+**Requirements:**
+
+**Data Engineering:**
+- Build scalable ETL pipelines for ingestion, transformation, and loading
+- Auto-refresh every 30 minutes using scheduled and event-driven triggers
+- Use distributed architecture to handle billions of records efficiently
+- Apply AI-based entity matching to link the same player across different sources and name spellings
+- Automatically detect duplicate player records
+- Handle name variations across eras, languages, and transliterations
+- Verify every data point from at least two independent sources before storing
+- Maintain both raw and cleaned datasets at all times
+- Support real-time streaming updates for live match data
+
+**Analytics Engines:**
+- Player-vs-player matchup engine with full head-to-head history
+- Batter-vs-bowler analytics with ball-type and length breakdown
+- Venue and ground analytics per player and team
+- Pitch-condition analytics — flat, turning, green top, dusty, slow, bouncy
+- Weakness detection engine covering:
+  - Swing, seam, spin, yorkers, bouncers, slower balls
+  - Left-arm pace, leg spin, off spin, wrist spin
+  - Short balls, death overs, powerplay overs
+  - First ball, new ball, old ball
+- Performance tracking across:
+  - Country, stadium, innings number
+  - Pressure situations and chase targets
+  - Weather and light conditions
+  - Pitch type and surface age
+  - Opposition team and captain
+  - Tournament type and knockout vs. league stage
+
+**AI and Intelligence Layer:**
+- Natural language explanation engine for every insight — plain English, no jargon without definition
+- AI confidence scores attached to every insight based on sample size and source quality
+- Video-event mapping where footage metadata is available
+- Historical career snapshots showing player evolution across seasons and years
+- Predictive analytics for current form and likely future performance
+- Graph database relationships between players, matchups, teams, and conditions
+- Vector search for semantic cricket intelligence — query by meaning, not just keywords
+- Embeddings generated from commentary, match reports, and ball-by-ball events
+- Player career timelines with annotated turning points
+- LLM-based explanation engine for casual user queries
+
+**Data Quality:**
+- Automated validation pipelines running continuously
+- Anomaly detection for statistically impossible or suspicious entries
+- Cross-source contradiction flagging with human review queue
+- Automated confidence scoring per data point
+- Historical record protection — no record ever permanently deleted, only versioned
+- Multilingual support for player names, grounds, and commentary sources
+
+---
+
+**Output Format:**
+
+Deliver the complete system design across all 20 sections below:
+
+1. **System Architecture** — end-to-end overview with component diagram
+2. **Database Schema Design** — tables, relationships, field definitions, indexing strategy
+3. **Data Pipeline Flow** — ingestion → validation → transformation → storage → serving
+4. **Source Collection Strategy** — how each source type is accessed, scraped, or subscribed to
+5. **AI/ML Components** — models used, training data, inference pipelines, MLflow tracking
+6. **Auto-Update Mechanism** — Airflow DAGs, Kafka topics, trigger logic, failure handling
+7. **Matchup Analytics Engine** — how player-vs-player data is built, stored, and queried
+8. **Weakness Detection Engine** — logic for identifying and scoring each vulnerability type
+9. **Data Validation Strategy** — rules, thresholds, conflict resolution, source weighting
+10. **Scalability Design** — horizontal scaling, partitioning, sharding, caching layers
+11. **API Design** — endpoints, query parameters, response formats, rate limits, authentication
+12. **Infrastructure Requirements** — compute, storage, networking, cloud provider recommendations
+13. **Storage Strategy** — Delta Lake structure, hot/warm/cold tiers, archival policy
+14. **Query Examples** — 10+ real example queries with expected output format
+15. **Example Insight Outputs** — 5+ sample player profiles written for a non-cricket audience
+16. **Risk Handling** — data loss, source failure, rate limiting, legal/licensing risks, recovery plans
+17. **Future Expansion Plan** — roadmap for adding video AI, wearable data, predictive betting, and coaching tools
+18. **Complete End-to-End Workflow** — step-by-step from raw source to final user-facing insight
+19. **Suggested Folder Structure** — full repository and project directory layout
+20. **Recommended Tech Stack** — Apache Spark, Kafka, Airflow, Delta Lake, Snowflake or BigQuery, PostgreSQL, Neo4j, Elasticsearch, Kubernetes, Python, Rust for high-performance ingestion, MLflow, TensorFlow or PyTorch, vector databases, OCR pipelines, computer vision for video tagging — with justification for each choice
+
+---
+
+**For every player profile generated, always include:**
+
+1. **Quick Summary** — 2 sentences a non-cricket fan understands in 10 seconds
+2. **Strengths vs Weaknesses** — plain English table
+3. **Ball-Type Breakdown** — performance score against each delivery type
+4. **Pitch-Type Heatmap** — score per surface condition
+5. **Top Matchups** — best and worst opponents with head-to-head stats
+6. **Ground-by-Ground** — venue performance ranked best to worst
+7. **Career Timeline** — form trend by year with annotated key moments
+8. **Danger Zone Alert** — single-line flag of biggest weakness in current match conditions
+9. **AI Confidence Score** — how reliable this profile is based on available data volume
+10. **Plain English Weakness Explainer** — where this player struggles, against whom, on what pitches, in what conditions, against which ball lengths, at which grounds, and in which match situations
+
